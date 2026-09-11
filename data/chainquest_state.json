@@ -1,0 +1,4214 @@
+{
+  "match": {
+    "id": "match_cq_mtpi0pvw",
+    "name": "ChainQuest Global Summit 2026",
+    "status": "CRISIS_PHASE",
+    "phase": "GENERAL_CRISIS",
+    "gameTimeSeconds": 602,
+    "phaseTimeRemaining": 2428,
+    "isTimerRunning": true,
+    "simulationStatus": "RUNNING",
+    "threatMeter": 75,
+    "globalFund": 0,
+    "showLeaderboard": true,
+    "announcement": "Match initialized. Convene national cabinets and register ministerial appointments.",
+    "createdAt": 1788680218892,
+    "startedAt": 1788680218895,
+    "endedAt": null,
+    "lastTickTime": 1788680815067,
+    "totalWorldPopulation": 1000000000,
+    "totalCountriesCount": 3
+  },
+  "teams": [
+    {
+      "id": "team_val_mtpi0ptv",
+      "name": "Republic of Valoria",
+      "code": "VAL",
+      "emblem": "🦅",
+      "creatorPlayerId": "pl_mtpi0ptv_ygj0j",
+      "zoneId": "zone_a",
+      "zoneName": "Zone Alpha: Northern Coalition",
+      "stats": {
+        "treasury": 194.2,
+        "gdp": 935.7,
+        "population": 333.33,
+        "food": 77,
+        "energy": 77,
+        "technology": 75,
+        "infrastructure": 75,
+        "happiness": 92.4,
+        "employment": 81,
+        "inflation": 2.5,
+        "foodSecurity": 77,
+        "energyGrid": 77,
+        "taxRate": 18.4
+      },
+      "initialStats": {
+        "treasury": 150,
+        "gdp": 900,
+        "population": 100,
+        "food": 75,
+        "energy": 75,
+        "technology": 75,
+        "infrastructure": 75,
+        "happiness": 75,
+        "employment": 93,
+        "inflation": 2.5,
+        "foodSecurity": 75,
+        "energyGrid": 75,
+        "taxRate": 20
+      },
+      "states": [
+        {
+          "id": "nation_val_mtpi0ptv_state_1",
+          "countryId": "nation_val_mtpi0ptv",
+          "name": "Republic of Valoria Northern Province (Finance & Agrilands)",
+          "code": "VAL-NP",
+          "ministerRole": "FINANCE_MINISTER",
+          "population": 111.11,
+          "producerPopulation": 33.33,
+          "consumerPopulation": 77.78,
+          "births": 0.17,
+          "deaths": 0.14,
+          "immigration": 0.02,
+          "emigration": 0.02,
+          "employment": 81,
+          "unemployment": 19,
+          "gdp": 311.9,
+          "developmentLevel": 4,
+          "developmentScore": 72,
+          "happiness": 92.39999999999984,
+          "infrastructure": 75,
+          "technology": 75,
+          "energyReliability": 82,
+          "treasuryBudgetShare": 35,
+          "needs": {
+            "Food": {
+              "need": "Food",
+              "label": "Food & Nutrition",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "kCal/capita"
+            },
+            "Water": {
+              "need": "Water",
+              "label": "Clean Water & Hydration",
+              "demand": 31.1,
+              "supply": 29.5,
+              "fulfillment": 95,
+              "shortage": 1.6,
+              "unit": "m³/capita"
+            },
+            "Housing": {
+              "need": "Housing",
+              "label": "Shelter & Habitats",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "dwellings"
+            },
+            "Healthcare": {
+              "need": "Healthcare",
+              "label": "Medical Care & Pharma",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "treatments"
+            },
+            "Education": {
+              "need": "Education",
+              "label": "Education & Training",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "school-places"
+            },
+            "Energy": {
+              "need": "Energy",
+              "label": "Power & Fuel Supply",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "MWh"
+            },
+            "Transport": {
+              "need": "Transport",
+              "label": "Public & Freight Transit",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "passenger-km"
+            },
+            "Connectivity": {
+              "need": "Connectivity",
+              "label": "Data & Telecommunications",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "Gbps"
+            },
+            "Recreation": {
+              "need": "Recreation",
+              "label": "Parks, Culture & Leisure",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "facilities"
+            },
+            "Safety": {
+              "need": "Safety",
+              "label": "Public Security & Civil Shield",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "patrols"
+            }
+          },
+          "amenities": {
+            "healthcare": 74,
+            "education": 76,
+            "housing": 78,
+            "water": 80,
+            "sanitation": 77,
+            "electricity": 82,
+            "transport": 73,
+            "safety": 79,
+            "recreation": 71
+          },
+          "sectors": {
+            "agriculture": {
+              "sector": "agriculture",
+              "name": "Agricultural Sector",
+              "baseCapacity": 80,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 80,
+              "allocatedBudget": 15,
+              "employmentShare": 18
+            },
+            "energy": {
+              "sector": "energy",
+              "name": "Energy Grid & Utilities",
+              "baseCapacity": 75,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 75,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "industry": {
+              "sector": "industry",
+              "name": "Industrial Manufacturing",
+              "baseCapacity": 78,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 78,
+              "allocatedBudget": 15,
+              "employmentShare": 22
+            },
+            "healthcare": {
+              "sector": "healthcare",
+              "name": "Healthcare & Life Sciences",
+              "baseCapacity": 72,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 72,
+              "allocatedBudget": 15,
+              "employmentShare": 14
+            },
+            "technology": {
+              "sector": "technology",
+              "name": "High-Tech & Digital Systems",
+              "baseCapacity": 70,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 70,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "construction": {
+              "sector": "construction",
+              "name": "Civil Construction & Infra",
+              "baseCapacity": 74,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 74,
+              "allocatedBudget": 15,
+              "employmentShare": 10
+            },
+            "services": {
+              "sector": "services",
+              "name": "Commercial & Financial Services",
+              "baseCapacity": 82,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 82,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            }
+          },
+          "resources": {
+            "food": {
+              "type": "food",
+              "name": "Grain & Food Rations",
+              "stockpile": 120,
+              "productionRate": 35,
+              "demandRate": 32,
+              "consumptionRate": 32,
+              "shortage": 0,
+              "marketPrice": 1.2,
+              "unit": "M Tons"
+            },
+            "energy": {
+              "type": "energy",
+              "name": "Electric Grid Gigawatts",
+              "stockpile": 95,
+              "productionRate": 28,
+              "demandRate": 26,
+              "consumptionRate": 26,
+              "shortage": 0,
+              "marketPrice": 2,
+              "unit": "GW"
+            },
+            "consumerGoods": {
+              "type": "consumerGoods",
+              "name": "Essential Consumer Goods",
+              "stockpile": 85,
+              "productionRate": 22,
+              "demandRate": 21,
+              "consumptionRate": 21,
+              "shortage": 0,
+              "marketPrice": 3.5,
+              "unit": "k Crates"
+            },
+            "rawMaterials": {
+              "type": "rawMaterials",
+              "name": "Industrial Raw Minerals",
+              "stockpile": 110,
+              "productionRate": 30,
+              "demandRate": 28,
+              "consumptionRate": 28,
+              "shortage": 0,
+              "marketPrice": 2.8,
+              "unit": "M Tons"
+            },
+            "medicine": {
+              "type": "medicine",
+              "name": "Medical Rations & Vaccines",
+              "stockpile": 80,
+              "productionRate": 18,
+              "demandRate": 16,
+              "consumptionRate": 16,
+              "shortage": 0,
+              "marketPrice": 4.5,
+              "unit": "k Doses"
+            },
+            "techComponents": {
+              "type": "techComponents",
+              "name": "Advanced Microchips & Tech",
+              "stockpile": 65,
+              "productionRate": 15,
+              "demandRate": 14,
+              "consumptionRate": 14,
+              "shortage": 0,
+              "marketPrice": 6,
+              "unit": "k Units"
+            }
+          },
+          "projects": [
+            {
+              "id": "proj_commercial_district",
+              "name": "Provincial Commercial Zone Overhaul",
+              "description": "Boosts local services and commerce efficiency",
+              "costTreasury": 4,
+              "costAp": 1,
+              "durationSeconds": 15,
+              "boostNeed": "Recreation",
+              "remainingSeconds": 0,
+              "status": "COMPLETED"
+            }
+          ],
+          "ministerName": "Marcus Vance"
+        },
+        {
+          "id": "nation_val_mtpi0ptv_state_2",
+          "countryId": "nation_val_mtpi0ptv",
+          "name": "Republic of Valoria Coastal Corridor (Infrastructure & Industry)",
+          "code": "VAL-CC",
+          "ministerRole": "INFRASTRUCTURE_TRANSPORT_MINISTER",
+          "population": 111.11,
+          "producerPopulation": 33.33,
+          "consumerPopulation": 77.78,
+          "births": 0.17,
+          "deaths": 0.14,
+          "immigration": 0.02,
+          "emigration": 0.02,
+          "employment": 81,
+          "unemployment": 19,
+          "gdp": 311.9,
+          "developmentLevel": 4,
+          "developmentScore": 72,
+          "happiness": 92.39999999999984,
+          "infrastructure": 75,
+          "technology": 75,
+          "energyReliability": 82,
+          "treasuryBudgetShare": 40,
+          "needs": {
+            "Food": {
+              "need": "Food",
+              "label": "Food & Nutrition",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "kCal/capita"
+            },
+            "Water": {
+              "need": "Water",
+              "label": "Clean Water & Hydration",
+              "demand": 31.1,
+              "supply": 29.5,
+              "fulfillment": 95,
+              "shortage": 1.6,
+              "unit": "m³/capita"
+            },
+            "Housing": {
+              "need": "Housing",
+              "label": "Shelter & Habitats",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "dwellings"
+            },
+            "Healthcare": {
+              "need": "Healthcare",
+              "label": "Medical Care & Pharma",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "treatments"
+            },
+            "Education": {
+              "need": "Education",
+              "label": "Education & Training",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "school-places"
+            },
+            "Energy": {
+              "need": "Energy",
+              "label": "Power & Fuel Supply",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "MWh"
+            },
+            "Transport": {
+              "need": "Transport",
+              "label": "Public & Freight Transit",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "passenger-km"
+            },
+            "Connectivity": {
+              "need": "Connectivity",
+              "label": "Data & Telecommunications",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "Gbps"
+            },
+            "Recreation": {
+              "need": "Recreation",
+              "label": "Parks, Culture & Leisure",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "facilities"
+            },
+            "Safety": {
+              "need": "Safety",
+              "label": "Public Security & Civil Shield",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "patrols"
+            }
+          },
+          "amenities": {
+            "healthcare": 74,
+            "education": 76,
+            "housing": 78,
+            "water": 80,
+            "sanitation": 77,
+            "electricity": 82,
+            "transport": 73,
+            "safety": 79,
+            "recreation": 71
+          },
+          "sectors": {
+            "agriculture": {
+              "sector": "agriculture",
+              "name": "Agricultural Sector",
+              "baseCapacity": 80,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 80,
+              "allocatedBudget": 15,
+              "employmentShare": 18
+            },
+            "energy": {
+              "sector": "energy",
+              "name": "Energy Grid & Utilities",
+              "baseCapacity": 75,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 75,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "industry": {
+              "sector": "industry",
+              "name": "Industrial Manufacturing",
+              "baseCapacity": 78,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 78,
+              "allocatedBudget": 15,
+              "employmentShare": 22
+            },
+            "healthcare": {
+              "sector": "healthcare",
+              "name": "Healthcare & Life Sciences",
+              "baseCapacity": 72,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 72,
+              "allocatedBudget": 15,
+              "employmentShare": 14
+            },
+            "technology": {
+              "sector": "technology",
+              "name": "High-Tech & Digital Systems",
+              "baseCapacity": 70,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 70,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "construction": {
+              "sector": "construction",
+              "name": "Civil Construction & Infra",
+              "baseCapacity": 74,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 74,
+              "allocatedBudget": 15,
+              "employmentShare": 10
+            },
+            "services": {
+              "sector": "services",
+              "name": "Commercial & Financial Services",
+              "baseCapacity": 82,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 82,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            }
+          },
+          "resources": {
+            "food": {
+              "type": "food",
+              "name": "Grain & Food Rations",
+              "stockpile": 120,
+              "productionRate": 35,
+              "demandRate": 32,
+              "consumptionRate": 32,
+              "shortage": 0,
+              "marketPrice": 1.2,
+              "unit": "M Tons"
+            },
+            "energy": {
+              "type": "energy",
+              "name": "Electric Grid Gigawatts",
+              "stockpile": 95,
+              "productionRate": 28,
+              "demandRate": 26,
+              "consumptionRate": 26,
+              "shortage": 0,
+              "marketPrice": 2,
+              "unit": "GW"
+            },
+            "consumerGoods": {
+              "type": "consumerGoods",
+              "name": "Essential Consumer Goods",
+              "stockpile": 85,
+              "productionRate": 22,
+              "demandRate": 21,
+              "consumptionRate": 21,
+              "shortage": 0,
+              "marketPrice": 3.5,
+              "unit": "k Crates"
+            },
+            "rawMaterials": {
+              "type": "rawMaterials",
+              "name": "Industrial Raw Minerals",
+              "stockpile": 110,
+              "productionRate": 30,
+              "demandRate": 28,
+              "consumptionRate": 28,
+              "shortage": 0,
+              "marketPrice": 2.8,
+              "unit": "M Tons"
+            },
+            "medicine": {
+              "type": "medicine",
+              "name": "Medical Rations & Vaccines",
+              "stockpile": 80,
+              "productionRate": 18,
+              "demandRate": 16,
+              "consumptionRate": 16,
+              "shortage": 0,
+              "marketPrice": 4.5,
+              "unit": "k Doses"
+            },
+            "techComponents": {
+              "type": "techComponents",
+              "name": "Advanced Microchips & Tech",
+              "stockpile": 65,
+              "productionRate": 15,
+              "demandRate": 14,
+              "consumptionRate": 14,
+              "shortage": 0,
+              "marketPrice": 6,
+              "unit": "k Units"
+            }
+          },
+          "projects": [],
+          "ministerName": "Kenji Sato"
+        },
+        {
+          "id": "nation_val_mtpi0ptv_state_3",
+          "countryId": "nation_val_mtpi0ptv",
+          "name": "Republic of Valoria Heartland Biosphere (Health & Environment)",
+          "code": "VAL-HB",
+          "ministerRole": "HEALTH_ENVIRONMENT_MINISTER",
+          "population": 111.11,
+          "producerPopulation": 33.33,
+          "consumerPopulation": 77.78,
+          "births": 0.17,
+          "deaths": 0.14,
+          "immigration": 0.02,
+          "emigration": 0.02,
+          "employment": 81,
+          "unemployment": 19,
+          "gdp": 311.9,
+          "developmentLevel": 4,
+          "developmentScore": 72,
+          "happiness": 92.39999999999984,
+          "infrastructure": 75,
+          "technology": 75,
+          "energyReliability": 82,
+          "treasuryBudgetShare": 25,
+          "needs": {
+            "Food": {
+              "need": "Food",
+              "label": "Food & Nutrition",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "kCal/capita"
+            },
+            "Water": {
+              "need": "Water",
+              "label": "Clean Water & Hydration",
+              "demand": 31.1,
+              "supply": 29.5,
+              "fulfillment": 95,
+              "shortage": 1.6,
+              "unit": "m³/capita"
+            },
+            "Housing": {
+              "need": "Housing",
+              "label": "Shelter & Habitats",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "dwellings"
+            },
+            "Healthcare": {
+              "need": "Healthcare",
+              "label": "Medical Care & Pharma",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "treatments"
+            },
+            "Education": {
+              "need": "Education",
+              "label": "Education & Training",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "school-places"
+            },
+            "Energy": {
+              "need": "Energy",
+              "label": "Power & Fuel Supply",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "MWh"
+            },
+            "Transport": {
+              "need": "Transport",
+              "label": "Public & Freight Transit",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "passenger-km"
+            },
+            "Connectivity": {
+              "need": "Connectivity",
+              "label": "Data & Telecommunications",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "Gbps"
+            },
+            "Recreation": {
+              "need": "Recreation",
+              "label": "Parks, Culture & Leisure",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "facilities"
+            },
+            "Safety": {
+              "need": "Safety",
+              "label": "Public Security & Civil Shield",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "patrols"
+            }
+          },
+          "amenities": {
+            "healthcare": 74,
+            "education": 76,
+            "housing": 78,
+            "water": 80,
+            "sanitation": 77,
+            "electricity": 82,
+            "transport": 73,
+            "safety": 79,
+            "recreation": 71
+          },
+          "sectors": {
+            "agriculture": {
+              "sector": "agriculture",
+              "name": "Agricultural Sector",
+              "baseCapacity": 80,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 80,
+              "allocatedBudget": 15,
+              "employmentShare": 18
+            },
+            "energy": {
+              "sector": "energy",
+              "name": "Energy Grid & Utilities",
+              "baseCapacity": 75,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 75,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "industry": {
+              "sector": "industry",
+              "name": "Industrial Manufacturing",
+              "baseCapacity": 78,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 78,
+              "allocatedBudget": 15,
+              "employmentShare": 22
+            },
+            "healthcare": {
+              "sector": "healthcare",
+              "name": "Healthcare & Life Sciences",
+              "baseCapacity": 72,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 72,
+              "allocatedBudget": 15,
+              "employmentShare": 14
+            },
+            "technology": {
+              "sector": "technology",
+              "name": "High-Tech & Digital Systems",
+              "baseCapacity": 70,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 70,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "construction": {
+              "sector": "construction",
+              "name": "Civil Construction & Infra",
+              "baseCapacity": 74,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 74,
+              "allocatedBudget": 15,
+              "employmentShare": 10
+            },
+            "services": {
+              "sector": "services",
+              "name": "Commercial & Financial Services",
+              "baseCapacity": 82,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 82,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            }
+          },
+          "resources": {
+            "food": {
+              "type": "food",
+              "name": "Grain & Food Rations",
+              "stockpile": 120,
+              "productionRate": 35,
+              "demandRate": 32,
+              "consumptionRate": 32,
+              "shortage": 0,
+              "marketPrice": 1.2,
+              "unit": "M Tons"
+            },
+            "energy": {
+              "type": "energy",
+              "name": "Electric Grid Gigawatts",
+              "stockpile": 95,
+              "productionRate": 28,
+              "demandRate": 26,
+              "consumptionRate": 26,
+              "shortage": 0,
+              "marketPrice": 2,
+              "unit": "GW"
+            },
+            "consumerGoods": {
+              "type": "consumerGoods",
+              "name": "Essential Consumer Goods",
+              "stockpile": 85,
+              "productionRate": 22,
+              "demandRate": 21,
+              "consumptionRate": 21,
+              "shortage": 0,
+              "marketPrice": 3.5,
+              "unit": "k Crates"
+            },
+            "rawMaterials": {
+              "type": "rawMaterials",
+              "name": "Industrial Raw Minerals",
+              "stockpile": 110,
+              "productionRate": 30,
+              "demandRate": 28,
+              "consumptionRate": 28,
+              "shortage": 0,
+              "marketPrice": 2.8,
+              "unit": "M Tons"
+            },
+            "medicine": {
+              "type": "medicine",
+              "name": "Medical Rations & Vaccines",
+              "stockpile": 80,
+              "productionRate": 18,
+              "demandRate": 16,
+              "consumptionRate": 16,
+              "shortage": 0,
+              "marketPrice": 4.5,
+              "unit": "k Doses"
+            },
+            "techComponents": {
+              "type": "techComponents",
+              "name": "Advanced Microchips & Tech",
+              "stockpile": 65,
+              "productionRate": 15,
+              "demandRate": 14,
+              "consumptionRate": 14,
+              "shortage": 0,
+              "marketPrice": 6,
+              "unit": "k Units"
+            }
+          },
+          "projects": [],
+          "ministerName": "Dr. Maya Lin"
+        }
+      ],
+      "developmentLevel": 4,
+      "developmentScore": 72,
+      "taxPolicy": {
+        "incomeTax": 22,
+        "corporateTax": 20,
+        "salesTax": 12,
+        "wealthTax": 2
+      },
+      "budgetDistribution": {
+        "healthcare": 22,
+        "education": 18,
+        "infrastructure": 25,
+        "defence": 15,
+        "research": 10,
+        "stateSubsidies": 10
+      },
+      "resources": {
+        "food": {
+          "type": "food",
+          "name": "Grain & Food Rations",
+          "stockpile": 10,
+          "productionRate": 35,
+          "demandRate": 32,
+          "consumptionRate": 32,
+          "shortage": 0,
+          "marketPrice": 1.2,
+          "unit": "M Tons"
+        },
+        "energy": {
+          "type": "energy",
+          "name": "Electric Grid Gigawatts",
+          "stockpile": 10,
+          "productionRate": 28,
+          "demandRate": 26,
+          "consumptionRate": 26,
+          "shortage": 0,
+          "marketPrice": 2,
+          "unit": "GW"
+        },
+        "consumerGoods": {
+          "type": "consumerGoods",
+          "name": "Essential Consumer Goods",
+          "stockpile": 85,
+          "productionRate": 22,
+          "demandRate": 21,
+          "consumptionRate": 21,
+          "shortage": 0,
+          "marketPrice": 3.5,
+          "unit": "k Crates"
+        },
+        "rawMaterials": {
+          "type": "rawMaterials",
+          "name": "Industrial Raw Minerals",
+          "stockpile": 110,
+          "productionRate": 30,
+          "demandRate": 28,
+          "consumptionRate": 28,
+          "shortage": 0,
+          "marketPrice": 2.8,
+          "unit": "M Tons"
+        },
+        "medicine": {
+          "type": "medicine",
+          "name": "Medical Rations & Vaccines",
+          "stockpile": 10,
+          "productionRate": 18,
+          "demandRate": 16,
+          "consumptionRate": 16,
+          "shortage": 0,
+          "marketPrice": 4.5,
+          "unit": "k Doses"
+        },
+        "techComponents": {
+          "type": "techComponents",
+          "name": "Advanced Microchips & Tech",
+          "stockpile": 65,
+          "productionRate": 15,
+          "demandRate": 14,
+          "consumptionRate": 14,
+          "shortage": 0,
+          "marketPrice": 6,
+          "unit": "k Units"
+        }
+      },
+      "actionPoints": 5,
+      "maxActionPoints": 5,
+      "players": {
+        "PRIME_MINISTER": {
+          "id": "pl_mtpi0ptv_ygj0j",
+          "name": "Elena Rostova",
+          "role": "PRIME_MINISTER",
+          "teamId": "team_val_mtpi0ptv",
+          "isOnline": true,
+          "joinedAt": 1788680218819
+        },
+        "FINANCE_MINISTER": {
+          "id": "pl_mtpi0pu1_mo8v5",
+          "name": "Marcus Vance",
+          "role": "FINANCE_MINISTER",
+          "teamId": "team_val_mtpi0ptv",
+          "isOnline": true,
+          "joinedAt": 1788680218825
+        },
+        "HEALTH_ENVIRONMENT_MINISTER": {
+          "id": "pl_mtpi0pux_btb6a",
+          "name": "Dr. Maya Lin",
+          "role": "HEALTH_ENVIRONMENT_MINISTER",
+          "teamId": "team_val_mtpi0ptv",
+          "isOnline": true,
+          "joinedAt": 1788680218858
+        },
+        "INFRASTRUCTURE_TRANSPORT_MINISTER": {
+          "id": "pl_mtpi0puk_5av8h",
+          "name": "Kenji Sato",
+          "role": "INFRASTRUCTURE_TRANSPORT_MINISTER",
+          "teamId": "team_val_mtpi0ptv",
+          "isOnline": true,
+          "joinedAt": 1788680218844
+        }
+      },
+      "unassignedMembers": [],
+      "isReady": true,
+      "activeCrisis": {
+        "crisisId": "crisis_blackout",
+        "title": "Continental Grid Failure & Cascading Blackouts",
+        "briefing": "A violent geomagnetic storm coupled with surging peak load tripped central transformers, plunging major industrial corridors into darkness and halting commuter transit lines.",
+        "relevantRole": "MINISTER_INDUSTRY",
+        "category": "General",
+        "assignedAt": 1788680218956,
+        "isResolved": false,
+        "penalties": {
+          "energy": -30,
+          "infrastructure": -18,
+          "gdp": -15
+        },
+        "activePenalties": {
+          "energy": -30,
+          "infrastructure": -18,
+          "gdp": -15
+        },
+        "mitigationRate": 0
+      },
+      "resolvedCrises": [],
+      "appliedActionIds": [],
+      "activePolicies": [],
+      "taxRate": 18.4,
+      "globalFundContribution": 0,
+      "aidGiven": 0,
+      "aidReceived": 0,
+      "successfulTradesCount": 0,
+      "crisisMitigatedCount": 0,
+      "createdAt": 1788680218819
+    },
+    {
+      "id": "team_sol_mtpi0pvo",
+      "name": "Solaris Federation",
+      "code": "SOL",
+      "emblem": "☀️",
+      "creatorPlayerId": "pl_mtpi0pvo_gcpmq",
+      "zoneId": "zone_b",
+      "zoneName": "Zone Beta: Equatorial Concord",
+      "stats": {
+        "treasury": 203.9,
+        "gdp": 935.7,
+        "population": 333.33,
+        "food": 77,
+        "energy": 77,
+        "technology": 75,
+        "infrastructure": 75,
+        "happiness": 92.4,
+        "employment": 81,
+        "inflation": 2.5,
+        "foodSecurity": 77,
+        "energyGrid": 77,
+        "taxRate": 20
+      },
+      "initialStats": {
+        "treasury": 150,
+        "gdp": 900,
+        "population": 100,
+        "food": 75,
+        "energy": 75,
+        "technology": 75,
+        "infrastructure": 75,
+        "happiness": 75,
+        "employment": 93,
+        "inflation": 2.5,
+        "foodSecurity": 75,
+        "energyGrid": 75,
+        "taxRate": 20
+      },
+      "states": [
+        {
+          "id": "nation_sol_mtpi0pvo_state_1",
+          "countryId": "nation_sol_mtpi0pvo",
+          "name": "Solaris Federation Northern Province (Finance & Agrilands)",
+          "code": "SOL-NP",
+          "ministerRole": "FINANCE_MINISTER",
+          "population": 111.11,
+          "producerPopulation": 33.33,
+          "consumerPopulation": 77.78,
+          "births": 0.17,
+          "deaths": 0.14,
+          "immigration": 0.02,
+          "emigration": 0.02,
+          "employment": 81,
+          "unemployment": 19,
+          "gdp": 311.9,
+          "developmentLevel": 4,
+          "developmentScore": 72,
+          "happiness": 92.39999999999984,
+          "infrastructure": 75,
+          "technology": 75,
+          "energyReliability": 82,
+          "treasuryBudgetShare": 33.3,
+          "needs": {
+            "Food": {
+              "need": "Food",
+              "label": "Food & Nutrition",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "kCal/capita"
+            },
+            "Water": {
+              "need": "Water",
+              "label": "Clean Water & Hydration",
+              "demand": 31.1,
+              "supply": 29.5,
+              "fulfillment": 95,
+              "shortage": 1.6,
+              "unit": "m³/capita"
+            },
+            "Housing": {
+              "need": "Housing",
+              "label": "Shelter & Habitats",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "dwellings"
+            },
+            "Healthcare": {
+              "need": "Healthcare",
+              "label": "Medical Care & Pharma",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "treatments"
+            },
+            "Education": {
+              "need": "Education",
+              "label": "Education & Training",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "school-places"
+            },
+            "Energy": {
+              "need": "Energy",
+              "label": "Power & Fuel Supply",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "MWh"
+            },
+            "Transport": {
+              "need": "Transport",
+              "label": "Public & Freight Transit",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "passenger-km"
+            },
+            "Connectivity": {
+              "need": "Connectivity",
+              "label": "Data & Telecommunications",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "Gbps"
+            },
+            "Recreation": {
+              "need": "Recreation",
+              "label": "Parks, Culture & Leisure",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "facilities"
+            },
+            "Safety": {
+              "need": "Safety",
+              "label": "Public Security & Civil Shield",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "patrols"
+            }
+          },
+          "amenities": {
+            "healthcare": 74,
+            "education": 76,
+            "housing": 78,
+            "water": 80,
+            "sanitation": 77,
+            "electricity": 82,
+            "transport": 73,
+            "safety": 79,
+            "recreation": 71
+          },
+          "sectors": {
+            "agriculture": {
+              "sector": "agriculture",
+              "name": "Agricultural Sector",
+              "baseCapacity": 80,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 80,
+              "allocatedBudget": 15,
+              "employmentShare": 18
+            },
+            "energy": {
+              "sector": "energy",
+              "name": "Energy Grid & Utilities",
+              "baseCapacity": 75,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 75,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "industry": {
+              "sector": "industry",
+              "name": "Industrial Manufacturing",
+              "baseCapacity": 78,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 78,
+              "allocatedBudget": 15,
+              "employmentShare": 22
+            },
+            "healthcare": {
+              "sector": "healthcare",
+              "name": "Healthcare & Life Sciences",
+              "baseCapacity": 72,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 72,
+              "allocatedBudget": 15,
+              "employmentShare": 14
+            },
+            "technology": {
+              "sector": "technology",
+              "name": "High-Tech & Digital Systems",
+              "baseCapacity": 70,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 70,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "construction": {
+              "sector": "construction",
+              "name": "Civil Construction & Infra",
+              "baseCapacity": 74,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 74,
+              "allocatedBudget": 15,
+              "employmentShare": 10
+            },
+            "services": {
+              "sector": "services",
+              "name": "Commercial & Financial Services",
+              "baseCapacity": 82,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 82,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            }
+          },
+          "resources": {
+            "food": {
+              "type": "food",
+              "name": "Grain & Food Rations",
+              "stockpile": 120,
+              "productionRate": 35,
+              "demandRate": 32,
+              "consumptionRate": 32,
+              "shortage": 0,
+              "marketPrice": 1.2,
+              "unit": "M Tons"
+            },
+            "energy": {
+              "type": "energy",
+              "name": "Electric Grid Gigawatts",
+              "stockpile": 95,
+              "productionRate": 28,
+              "demandRate": 26,
+              "consumptionRate": 26,
+              "shortage": 0,
+              "marketPrice": 2,
+              "unit": "GW"
+            },
+            "consumerGoods": {
+              "type": "consumerGoods",
+              "name": "Essential Consumer Goods",
+              "stockpile": 85,
+              "productionRate": 22,
+              "demandRate": 21,
+              "consumptionRate": 21,
+              "shortage": 0,
+              "marketPrice": 3.5,
+              "unit": "k Crates"
+            },
+            "rawMaterials": {
+              "type": "rawMaterials",
+              "name": "Industrial Raw Minerals",
+              "stockpile": 110,
+              "productionRate": 30,
+              "demandRate": 28,
+              "consumptionRate": 28,
+              "shortage": 0,
+              "marketPrice": 2.8,
+              "unit": "M Tons"
+            },
+            "medicine": {
+              "type": "medicine",
+              "name": "Medical Rations & Vaccines",
+              "stockpile": 80,
+              "productionRate": 18,
+              "demandRate": 16,
+              "consumptionRate": 16,
+              "shortage": 0,
+              "marketPrice": 4.5,
+              "unit": "k Doses"
+            },
+            "techComponents": {
+              "type": "techComponents",
+              "name": "Advanced Microchips & Tech",
+              "stockpile": 65,
+              "productionRate": 15,
+              "demandRate": 14,
+              "consumptionRate": 14,
+              "shortage": 0,
+              "marketPrice": 6,
+              "unit": "k Units"
+            }
+          },
+          "projects": []
+        },
+        {
+          "id": "nation_sol_mtpi0pvo_state_2",
+          "countryId": "nation_sol_mtpi0pvo",
+          "name": "Solaris Federation Coastal Corridor (Infrastructure & Industry)",
+          "code": "SOL-CC",
+          "ministerRole": "INFRASTRUCTURE_TRANSPORT_MINISTER",
+          "population": 111.11,
+          "producerPopulation": 33.33,
+          "consumerPopulation": 77.78,
+          "births": 0.17,
+          "deaths": 0.14,
+          "immigration": 0.02,
+          "emigration": 0.02,
+          "employment": 81,
+          "unemployment": 19,
+          "gdp": 311.9,
+          "developmentLevel": 4,
+          "developmentScore": 72,
+          "happiness": 92.39999999999984,
+          "infrastructure": 75,
+          "technology": 75,
+          "energyReliability": 82,
+          "treasuryBudgetShare": 33.3,
+          "needs": {
+            "Food": {
+              "need": "Food",
+              "label": "Food & Nutrition",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "kCal/capita"
+            },
+            "Water": {
+              "need": "Water",
+              "label": "Clean Water & Hydration",
+              "demand": 31.1,
+              "supply": 29.5,
+              "fulfillment": 95,
+              "shortage": 1.6,
+              "unit": "m³/capita"
+            },
+            "Housing": {
+              "need": "Housing",
+              "label": "Shelter & Habitats",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "dwellings"
+            },
+            "Healthcare": {
+              "need": "Healthcare",
+              "label": "Medical Care & Pharma",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "treatments"
+            },
+            "Education": {
+              "need": "Education",
+              "label": "Education & Training",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "school-places"
+            },
+            "Energy": {
+              "need": "Energy",
+              "label": "Power & Fuel Supply",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "MWh"
+            },
+            "Transport": {
+              "need": "Transport",
+              "label": "Public & Freight Transit",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "passenger-km"
+            },
+            "Connectivity": {
+              "need": "Connectivity",
+              "label": "Data & Telecommunications",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "Gbps"
+            },
+            "Recreation": {
+              "need": "Recreation",
+              "label": "Parks, Culture & Leisure",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "facilities"
+            },
+            "Safety": {
+              "need": "Safety",
+              "label": "Public Security & Civil Shield",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "patrols"
+            }
+          },
+          "amenities": {
+            "healthcare": 74,
+            "education": 76,
+            "housing": 78,
+            "water": 80,
+            "sanitation": 77,
+            "electricity": 82,
+            "transport": 73,
+            "safety": 79,
+            "recreation": 71
+          },
+          "sectors": {
+            "agriculture": {
+              "sector": "agriculture",
+              "name": "Agricultural Sector",
+              "baseCapacity": 80,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 80,
+              "allocatedBudget": 15,
+              "employmentShare": 18
+            },
+            "energy": {
+              "sector": "energy",
+              "name": "Energy Grid & Utilities",
+              "baseCapacity": 75,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 75,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "industry": {
+              "sector": "industry",
+              "name": "Industrial Manufacturing",
+              "baseCapacity": 78,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 78,
+              "allocatedBudget": 15,
+              "employmentShare": 22
+            },
+            "healthcare": {
+              "sector": "healthcare",
+              "name": "Healthcare & Life Sciences",
+              "baseCapacity": 72,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 72,
+              "allocatedBudget": 15,
+              "employmentShare": 14
+            },
+            "technology": {
+              "sector": "technology",
+              "name": "High-Tech & Digital Systems",
+              "baseCapacity": 70,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 70,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "construction": {
+              "sector": "construction",
+              "name": "Civil Construction & Infra",
+              "baseCapacity": 74,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 74,
+              "allocatedBudget": 15,
+              "employmentShare": 10
+            },
+            "services": {
+              "sector": "services",
+              "name": "Commercial & Financial Services",
+              "baseCapacity": 82,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 82,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            }
+          },
+          "resources": {
+            "food": {
+              "type": "food",
+              "name": "Grain & Food Rations",
+              "stockpile": 120,
+              "productionRate": 35,
+              "demandRate": 32,
+              "consumptionRate": 32,
+              "shortage": 0,
+              "marketPrice": 1.2,
+              "unit": "M Tons"
+            },
+            "energy": {
+              "type": "energy",
+              "name": "Electric Grid Gigawatts",
+              "stockpile": 95,
+              "productionRate": 28,
+              "demandRate": 26,
+              "consumptionRate": 26,
+              "shortage": 0,
+              "marketPrice": 2,
+              "unit": "GW"
+            },
+            "consumerGoods": {
+              "type": "consumerGoods",
+              "name": "Essential Consumer Goods",
+              "stockpile": 85,
+              "productionRate": 22,
+              "demandRate": 21,
+              "consumptionRate": 21,
+              "shortage": 0,
+              "marketPrice": 3.5,
+              "unit": "k Crates"
+            },
+            "rawMaterials": {
+              "type": "rawMaterials",
+              "name": "Industrial Raw Minerals",
+              "stockpile": 110,
+              "productionRate": 30,
+              "demandRate": 28,
+              "consumptionRate": 28,
+              "shortage": 0,
+              "marketPrice": 2.8,
+              "unit": "M Tons"
+            },
+            "medicine": {
+              "type": "medicine",
+              "name": "Medical Rations & Vaccines",
+              "stockpile": 80,
+              "productionRate": 18,
+              "demandRate": 16,
+              "consumptionRate": 16,
+              "shortage": 0,
+              "marketPrice": 4.5,
+              "unit": "k Doses"
+            },
+            "techComponents": {
+              "type": "techComponents",
+              "name": "Advanced Microchips & Tech",
+              "stockpile": 65,
+              "productionRate": 15,
+              "demandRate": 14,
+              "consumptionRate": 14,
+              "shortage": 0,
+              "marketPrice": 6,
+              "unit": "k Units"
+            }
+          },
+          "projects": []
+        },
+        {
+          "id": "nation_sol_mtpi0pvo_state_3",
+          "countryId": "nation_sol_mtpi0pvo",
+          "name": "Solaris Federation Heartland Biosphere (Health & Environment)",
+          "code": "SOL-HB",
+          "ministerRole": "HEALTH_ENVIRONMENT_MINISTER",
+          "population": 111.11,
+          "producerPopulation": 33.33,
+          "consumerPopulation": 77.78,
+          "births": 0.17,
+          "deaths": 0.14,
+          "immigration": 0.02,
+          "emigration": 0.02,
+          "employment": 81,
+          "unemployment": 19,
+          "gdp": 311.9,
+          "developmentLevel": 4,
+          "developmentScore": 72,
+          "happiness": 92.39999999999984,
+          "infrastructure": 75,
+          "technology": 75,
+          "energyReliability": 82,
+          "treasuryBudgetShare": 33.3,
+          "needs": {
+            "Food": {
+              "need": "Food",
+              "label": "Food & Nutrition",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "kCal/capita"
+            },
+            "Water": {
+              "need": "Water",
+              "label": "Clean Water & Hydration",
+              "demand": 31.1,
+              "supply": 29.5,
+              "fulfillment": 95,
+              "shortage": 1.6,
+              "unit": "m³/capita"
+            },
+            "Housing": {
+              "need": "Housing",
+              "label": "Shelter & Habitats",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "dwellings"
+            },
+            "Healthcare": {
+              "need": "Healthcare",
+              "label": "Medical Care & Pharma",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "treatments"
+            },
+            "Education": {
+              "need": "Education",
+              "label": "Education & Training",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "school-places"
+            },
+            "Energy": {
+              "need": "Energy",
+              "label": "Power & Fuel Supply",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "MWh"
+            },
+            "Transport": {
+              "need": "Transport",
+              "label": "Public & Freight Transit",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "passenger-km"
+            },
+            "Connectivity": {
+              "need": "Connectivity",
+              "label": "Data & Telecommunications",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "Gbps"
+            },
+            "Recreation": {
+              "need": "Recreation",
+              "label": "Parks, Culture & Leisure",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "facilities"
+            },
+            "Safety": {
+              "need": "Safety",
+              "label": "Public Security & Civil Shield",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "patrols"
+            }
+          },
+          "amenities": {
+            "healthcare": 74,
+            "education": 76,
+            "housing": 78,
+            "water": 80,
+            "sanitation": 77,
+            "electricity": 82,
+            "transport": 73,
+            "safety": 79,
+            "recreation": 71
+          },
+          "sectors": {
+            "agriculture": {
+              "sector": "agriculture",
+              "name": "Agricultural Sector",
+              "baseCapacity": 80,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 80,
+              "allocatedBudget": 15,
+              "employmentShare": 18
+            },
+            "energy": {
+              "sector": "energy",
+              "name": "Energy Grid & Utilities",
+              "baseCapacity": 75,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 75,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "industry": {
+              "sector": "industry",
+              "name": "Industrial Manufacturing",
+              "baseCapacity": 78,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 78,
+              "allocatedBudget": 15,
+              "employmentShare": 22
+            },
+            "healthcare": {
+              "sector": "healthcare",
+              "name": "Healthcare & Life Sciences",
+              "baseCapacity": 72,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 72,
+              "allocatedBudget": 15,
+              "employmentShare": 14
+            },
+            "technology": {
+              "sector": "technology",
+              "name": "High-Tech & Digital Systems",
+              "baseCapacity": 70,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 70,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "construction": {
+              "sector": "construction",
+              "name": "Civil Construction & Infra",
+              "baseCapacity": 74,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 74,
+              "allocatedBudget": 15,
+              "employmentShare": 10
+            },
+            "services": {
+              "sector": "services",
+              "name": "Commercial & Financial Services",
+              "baseCapacity": 82,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 82,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            }
+          },
+          "resources": {
+            "food": {
+              "type": "food",
+              "name": "Grain & Food Rations",
+              "stockpile": 120,
+              "productionRate": 35,
+              "demandRate": 32,
+              "consumptionRate": 32,
+              "shortage": 0,
+              "marketPrice": 1.2,
+              "unit": "M Tons"
+            },
+            "energy": {
+              "type": "energy",
+              "name": "Electric Grid Gigawatts",
+              "stockpile": 95,
+              "productionRate": 28,
+              "demandRate": 26,
+              "consumptionRate": 26,
+              "shortage": 0,
+              "marketPrice": 2,
+              "unit": "GW"
+            },
+            "consumerGoods": {
+              "type": "consumerGoods",
+              "name": "Essential Consumer Goods",
+              "stockpile": 85,
+              "productionRate": 22,
+              "demandRate": 21,
+              "consumptionRate": 21,
+              "shortage": 0,
+              "marketPrice": 3.5,
+              "unit": "k Crates"
+            },
+            "rawMaterials": {
+              "type": "rawMaterials",
+              "name": "Industrial Raw Minerals",
+              "stockpile": 110,
+              "productionRate": 30,
+              "demandRate": 28,
+              "consumptionRate": 28,
+              "shortage": 0,
+              "marketPrice": 2.8,
+              "unit": "M Tons"
+            },
+            "medicine": {
+              "type": "medicine",
+              "name": "Medical Rations & Vaccines",
+              "stockpile": 80,
+              "productionRate": 18,
+              "demandRate": 16,
+              "consumptionRate": 16,
+              "shortage": 0,
+              "marketPrice": 4.5,
+              "unit": "k Doses"
+            },
+            "techComponents": {
+              "type": "techComponents",
+              "name": "Advanced Microchips & Tech",
+              "stockpile": 65,
+              "productionRate": 15,
+              "demandRate": 14,
+              "consumptionRate": 14,
+              "shortage": 0,
+              "marketPrice": 6,
+              "unit": "k Units"
+            }
+          },
+          "projects": []
+        }
+      ],
+      "developmentLevel": 4,
+      "developmentScore": 72,
+      "taxPolicy": {
+        "incomeTax": 20,
+        "corporateTax": 18,
+        "salesTax": 12,
+        "tradeDuty": 5
+      },
+      "budgetDistribution": {
+        "healthcare": 22,
+        "education": 18,
+        "infrastructure": 25,
+        "defence": 15,
+        "research": 10,
+        "stateSubsidies": 10
+      },
+      "resources": {
+        "food": {
+          "type": "food",
+          "name": "Grain & Food Rations",
+          "stockpile": 10,
+          "productionRate": 35,
+          "demandRate": 32,
+          "consumptionRate": 32,
+          "shortage": 0,
+          "marketPrice": 1.2,
+          "unit": "M Tons"
+        },
+        "energy": {
+          "type": "energy",
+          "name": "Electric Grid Gigawatts",
+          "stockpile": 10,
+          "productionRate": 28,
+          "demandRate": 26,
+          "consumptionRate": 26,
+          "shortage": 0,
+          "marketPrice": 2,
+          "unit": "GW"
+        },
+        "consumerGoods": {
+          "type": "consumerGoods",
+          "name": "Essential Consumer Goods",
+          "stockpile": 85,
+          "productionRate": 22,
+          "demandRate": 21,
+          "consumptionRate": 21,
+          "shortage": 0,
+          "marketPrice": 3.5,
+          "unit": "k Crates"
+        },
+        "rawMaterials": {
+          "type": "rawMaterials",
+          "name": "Industrial Raw Minerals",
+          "stockpile": 110,
+          "productionRate": 30,
+          "demandRate": 28,
+          "consumptionRate": 28,
+          "shortage": 0,
+          "marketPrice": 2.8,
+          "unit": "M Tons"
+        },
+        "medicine": {
+          "type": "medicine",
+          "name": "Medical Rations & Vaccines",
+          "stockpile": 10,
+          "productionRate": 18,
+          "demandRate": 16,
+          "consumptionRate": 16,
+          "shortage": 0,
+          "marketPrice": 4.5,
+          "unit": "k Doses"
+        },
+        "techComponents": {
+          "type": "techComponents",
+          "name": "Advanced Microchips & Tech",
+          "stockpile": 65,
+          "productionRate": 15,
+          "demandRate": 14,
+          "consumptionRate": 14,
+          "shortage": 0,
+          "marketPrice": 6,
+          "unit": "k Units"
+        }
+      },
+      "actionPoints": 5,
+      "maxActionPoints": 5,
+      "players": {
+        "PRIME_MINISTER": {
+          "id": "pl_mtpi0pvo_gcpmq",
+          "name": "Arthur Pendelton",
+          "role": "PRIME_MINISTER",
+          "teamId": "team_sol_mtpi0pvo",
+          "isOnline": true,
+          "joinedAt": 1788680218884
+        },
+        "FINANCE_MINISTER": null,
+        "HEALTH_ENVIRONMENT_MINISTER": null,
+        "INFRASTRUCTURE_TRANSPORT_MINISTER": null
+      },
+      "unassignedMembers": [],
+      "isReady": false,
+      "activeCrisis": {
+        "crisisId": "crisis_pandemic",
+        "title": "Novel Respiratory Pathogen & Healthcare Surge",
+        "briefing": "A virulent airborne pathogen with a 10-day incubation period has flooded ICU wards, causing severe absenteeism across core logistics hubs and essential services.",
+        "relevantRole": "MINISTER_TECH",
+        "category": "General",
+        "assignedAt": 1788680218956,
+        "isResolved": false,
+        "penalties": {
+          "happiness": -24,
+          "population": -4,
+          "gdp": -20
+        },
+        "activePenalties": {
+          "happiness": -24,
+          "population": -4,
+          "gdp": -20
+        },
+        "mitigationRate": 0
+      },
+      "resolvedCrises": [],
+      "appliedActionIds": [],
+      "activePolicies": [],
+      "taxRate": 20,
+      "globalFundContribution": 0,
+      "aidGiven": 0,
+      "aidReceived": 0,
+      "successfulTradesCount": 0,
+      "crisisMitigatedCount": 0,
+      "createdAt": 1788680218884
+    },
+    {
+      "id": "team_ely_mtpidi55",
+      "name": "Elysium Republic",
+      "code": "ELY",
+      "emblem": "🦅",
+      "creatorPlayerId": "pl_mtpidi55_xfsrj",
+      "zoneId": "zone_c",
+      "zoneName": "Zone Gamma: Oceanic Rim",
+      "stats": {
+        "treasury": 150,
+        "gdp": 900,
+        "population": 333.33,
+        "food": 75,
+        "energy": 75,
+        "technology": 75,
+        "infrastructure": 75,
+        "happiness": 75,
+        "employment": 93,
+        "inflation": 2.5,
+        "foodSecurity": 75,
+        "energyGrid": 75,
+        "taxRate": 20
+      },
+      "initialStats": {
+        "treasury": 150,
+        "gdp": 900,
+        "population": 100,
+        "food": 75,
+        "energy": 75,
+        "technology": 75,
+        "infrastructure": 75,
+        "happiness": 75,
+        "employment": 93,
+        "inflation": 2.5,
+        "foodSecurity": 75,
+        "energyGrid": 75,
+        "taxRate": 20
+      },
+      "states": [
+        {
+          "id": "nation_ely_mtpidi55_state_1",
+          "countryId": "nation_ely_mtpidi55",
+          "name": "Elysium Republic Northern Province (Finance & Agrilands)",
+          "code": "ELY-NP",
+          "ministerRole": "FINANCE_MINISTER",
+          "population": 111.11,
+          "producerPopulation": 33.33,
+          "consumerPopulation": 77.78,
+          "births": 0.4,
+          "deaths": 0.27,
+          "immigration": 0.1,
+          "emigration": 0.1,
+          "employment": 93,
+          "unemployment": 7,
+          "gdp": 300,
+          "developmentLevel": 3,
+          "developmentScore": 56,
+          "happiness": 75,
+          "infrastructure": 75,
+          "technology": 75,
+          "energyReliability": 82,
+          "treasuryBudgetShare": 33.3,
+          "needs": {
+            "Food": {
+              "need": "Food",
+              "label": "Food & Nutrition",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "kCal/capita"
+            },
+            "Water": {
+              "need": "Water",
+              "label": "Clean Water & Hydration",
+              "demand": 31.1,
+              "supply": 29.5,
+              "fulfillment": 95,
+              "shortage": 1.6,
+              "unit": "m³/capita"
+            },
+            "Housing": {
+              "need": "Housing",
+              "label": "Shelter & Habitats",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "dwellings"
+            },
+            "Healthcare": {
+              "need": "Healthcare",
+              "label": "Medical Care & Pharma",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "treatments"
+            },
+            "Education": {
+              "need": "Education",
+              "label": "Education & Training",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "school-places"
+            },
+            "Energy": {
+              "need": "Energy",
+              "label": "Power & Fuel Supply",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "MWh"
+            },
+            "Transport": {
+              "need": "Transport",
+              "label": "Public & Freight Transit",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "passenger-km"
+            },
+            "Connectivity": {
+              "need": "Connectivity",
+              "label": "Data & Telecommunications",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "Gbps"
+            },
+            "Recreation": {
+              "need": "Recreation",
+              "label": "Parks, Culture & Leisure",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "facilities"
+            },
+            "Safety": {
+              "need": "Safety",
+              "label": "Public Security & Civil Shield",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "patrols"
+            }
+          },
+          "amenities": {
+            "healthcare": 74,
+            "education": 76,
+            "housing": 78,
+            "water": 80,
+            "sanitation": 77,
+            "electricity": 82,
+            "transport": 73,
+            "safety": 79,
+            "recreation": 71
+          },
+          "sectors": {
+            "agriculture": {
+              "sector": "agriculture",
+              "name": "Agricultural Sector",
+              "baseCapacity": 80,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 80,
+              "allocatedBudget": 15,
+              "employmentShare": 18
+            },
+            "energy": {
+              "sector": "energy",
+              "name": "Energy Grid & Utilities",
+              "baseCapacity": 75,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 75,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "industry": {
+              "sector": "industry",
+              "name": "Industrial Manufacturing",
+              "baseCapacity": 78,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 78,
+              "allocatedBudget": 15,
+              "employmentShare": 22
+            },
+            "healthcare": {
+              "sector": "healthcare",
+              "name": "Healthcare & Life Sciences",
+              "baseCapacity": 72,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 72,
+              "allocatedBudget": 15,
+              "employmentShare": 14
+            },
+            "technology": {
+              "sector": "technology",
+              "name": "High-Tech & Digital Systems",
+              "baseCapacity": 70,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 70,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "construction": {
+              "sector": "construction",
+              "name": "Civil Construction & Infra",
+              "baseCapacity": 74,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 74,
+              "allocatedBudget": 15,
+              "employmentShare": 10
+            },
+            "services": {
+              "sector": "services",
+              "name": "Commercial & Financial Services",
+              "baseCapacity": 82,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 82,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            }
+          },
+          "resources": {
+            "food": {
+              "type": "food",
+              "name": "Grain & Food Rations",
+              "stockpile": 120,
+              "productionRate": 35,
+              "demandRate": 32,
+              "consumptionRate": 32,
+              "shortage": 0,
+              "marketPrice": 1.2,
+              "unit": "M Tons"
+            },
+            "energy": {
+              "type": "energy",
+              "name": "Electric Grid Gigawatts",
+              "stockpile": 95,
+              "productionRate": 28,
+              "demandRate": 26,
+              "consumptionRate": 26,
+              "shortage": 0,
+              "marketPrice": 2,
+              "unit": "GW"
+            },
+            "consumerGoods": {
+              "type": "consumerGoods",
+              "name": "Essential Consumer Goods",
+              "stockpile": 85,
+              "productionRate": 22,
+              "demandRate": 21,
+              "consumptionRate": 21,
+              "shortage": 0,
+              "marketPrice": 3.5,
+              "unit": "k Crates"
+            },
+            "rawMaterials": {
+              "type": "rawMaterials",
+              "name": "Industrial Raw Minerals",
+              "stockpile": 110,
+              "productionRate": 30,
+              "demandRate": 28,
+              "consumptionRate": 28,
+              "shortage": 0,
+              "marketPrice": 2.8,
+              "unit": "M Tons"
+            },
+            "medicine": {
+              "type": "medicine",
+              "name": "Medical Rations & Vaccines",
+              "stockpile": 80,
+              "productionRate": 18,
+              "demandRate": 16,
+              "consumptionRate": 16,
+              "shortage": 0,
+              "marketPrice": 4.5,
+              "unit": "k Doses"
+            },
+            "techComponents": {
+              "type": "techComponents",
+              "name": "Advanced Microchips & Tech",
+              "stockpile": 65,
+              "productionRate": 15,
+              "demandRate": 14,
+              "consumptionRate": 14,
+              "shortage": 0,
+              "marketPrice": 6,
+              "unit": "k Units"
+            }
+          },
+          "projects": []
+        },
+        {
+          "id": "nation_ely_mtpidi55_state_2",
+          "countryId": "nation_ely_mtpidi55",
+          "name": "Elysium Republic Coastal Corridor (Infrastructure & Industry)",
+          "code": "ELY-CC",
+          "ministerRole": "INFRASTRUCTURE_TRANSPORT_MINISTER",
+          "population": 111.11,
+          "producerPopulation": 33.33,
+          "consumerPopulation": 77.78,
+          "births": 0.4,
+          "deaths": 0.27,
+          "immigration": 0.1,
+          "emigration": 0.1,
+          "employment": 93,
+          "unemployment": 7,
+          "gdp": 300,
+          "developmentLevel": 3,
+          "developmentScore": 56,
+          "happiness": 75,
+          "infrastructure": 75,
+          "technology": 75,
+          "energyReliability": 82,
+          "treasuryBudgetShare": 33.3,
+          "needs": {
+            "Food": {
+              "need": "Food",
+              "label": "Food & Nutrition",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "kCal/capita"
+            },
+            "Water": {
+              "need": "Water",
+              "label": "Clean Water & Hydration",
+              "demand": 31.1,
+              "supply": 29.5,
+              "fulfillment": 95,
+              "shortage": 1.6,
+              "unit": "m³/capita"
+            },
+            "Housing": {
+              "need": "Housing",
+              "label": "Shelter & Habitats",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "dwellings"
+            },
+            "Healthcare": {
+              "need": "Healthcare",
+              "label": "Medical Care & Pharma",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "treatments"
+            },
+            "Education": {
+              "need": "Education",
+              "label": "Education & Training",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "school-places"
+            },
+            "Energy": {
+              "need": "Energy",
+              "label": "Power & Fuel Supply",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "MWh"
+            },
+            "Transport": {
+              "need": "Transport",
+              "label": "Public & Freight Transit",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "passenger-km"
+            },
+            "Connectivity": {
+              "need": "Connectivity",
+              "label": "Data & Telecommunications",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "Gbps"
+            },
+            "Recreation": {
+              "need": "Recreation",
+              "label": "Parks, Culture & Leisure",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "facilities"
+            },
+            "Safety": {
+              "need": "Safety",
+              "label": "Public Security & Civil Shield",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "patrols"
+            }
+          },
+          "amenities": {
+            "healthcare": 74,
+            "education": 76,
+            "housing": 78,
+            "water": 80,
+            "sanitation": 77,
+            "electricity": 82,
+            "transport": 73,
+            "safety": 79,
+            "recreation": 71
+          },
+          "sectors": {
+            "agriculture": {
+              "sector": "agriculture",
+              "name": "Agricultural Sector",
+              "baseCapacity": 80,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 80,
+              "allocatedBudget": 15,
+              "employmentShare": 18
+            },
+            "energy": {
+              "sector": "energy",
+              "name": "Energy Grid & Utilities",
+              "baseCapacity": 75,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 75,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "industry": {
+              "sector": "industry",
+              "name": "Industrial Manufacturing",
+              "baseCapacity": 78,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 78,
+              "allocatedBudget": 15,
+              "employmentShare": 22
+            },
+            "healthcare": {
+              "sector": "healthcare",
+              "name": "Healthcare & Life Sciences",
+              "baseCapacity": 72,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 72,
+              "allocatedBudget": 15,
+              "employmentShare": 14
+            },
+            "technology": {
+              "sector": "technology",
+              "name": "High-Tech & Digital Systems",
+              "baseCapacity": 70,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 70,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "construction": {
+              "sector": "construction",
+              "name": "Civil Construction & Infra",
+              "baseCapacity": 74,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 74,
+              "allocatedBudget": 15,
+              "employmentShare": 10
+            },
+            "services": {
+              "sector": "services",
+              "name": "Commercial & Financial Services",
+              "baseCapacity": 82,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 82,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            }
+          },
+          "resources": {
+            "food": {
+              "type": "food",
+              "name": "Grain & Food Rations",
+              "stockpile": 120,
+              "productionRate": 35,
+              "demandRate": 32,
+              "consumptionRate": 32,
+              "shortage": 0,
+              "marketPrice": 1.2,
+              "unit": "M Tons"
+            },
+            "energy": {
+              "type": "energy",
+              "name": "Electric Grid Gigawatts",
+              "stockpile": 95,
+              "productionRate": 28,
+              "demandRate": 26,
+              "consumptionRate": 26,
+              "shortage": 0,
+              "marketPrice": 2,
+              "unit": "GW"
+            },
+            "consumerGoods": {
+              "type": "consumerGoods",
+              "name": "Essential Consumer Goods",
+              "stockpile": 85,
+              "productionRate": 22,
+              "demandRate": 21,
+              "consumptionRate": 21,
+              "shortage": 0,
+              "marketPrice": 3.5,
+              "unit": "k Crates"
+            },
+            "rawMaterials": {
+              "type": "rawMaterials",
+              "name": "Industrial Raw Minerals",
+              "stockpile": 110,
+              "productionRate": 30,
+              "demandRate": 28,
+              "consumptionRate": 28,
+              "shortage": 0,
+              "marketPrice": 2.8,
+              "unit": "M Tons"
+            },
+            "medicine": {
+              "type": "medicine",
+              "name": "Medical Rations & Vaccines",
+              "stockpile": 80,
+              "productionRate": 18,
+              "demandRate": 16,
+              "consumptionRate": 16,
+              "shortage": 0,
+              "marketPrice": 4.5,
+              "unit": "k Doses"
+            },
+            "techComponents": {
+              "type": "techComponents",
+              "name": "Advanced Microchips & Tech",
+              "stockpile": 65,
+              "productionRate": 15,
+              "demandRate": 14,
+              "consumptionRate": 14,
+              "shortage": 0,
+              "marketPrice": 6,
+              "unit": "k Units"
+            }
+          },
+          "projects": []
+        },
+        {
+          "id": "nation_ely_mtpidi55_state_3",
+          "countryId": "nation_ely_mtpidi55",
+          "name": "Elysium Republic Heartland Biosphere (Health & Environment)",
+          "code": "ELY-HB",
+          "ministerRole": "HEALTH_ENVIRONMENT_MINISTER",
+          "population": 111.11,
+          "producerPopulation": 33.33,
+          "consumerPopulation": 77.78,
+          "births": 0.4,
+          "deaths": 0.27,
+          "immigration": 0.1,
+          "emigration": 0.1,
+          "employment": 93,
+          "unemployment": 7,
+          "gdp": 300,
+          "developmentLevel": 3,
+          "developmentScore": 56,
+          "happiness": 75,
+          "infrastructure": 75,
+          "technology": 75,
+          "energyReliability": 82,
+          "treasuryBudgetShare": 33.3,
+          "needs": {
+            "Food": {
+              "need": "Food",
+              "label": "Food & Nutrition",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "kCal/capita"
+            },
+            "Water": {
+              "need": "Water",
+              "label": "Clean Water & Hydration",
+              "demand": 31.1,
+              "supply": 29.5,
+              "fulfillment": 95,
+              "shortage": 1.6,
+              "unit": "m³/capita"
+            },
+            "Housing": {
+              "need": "Housing",
+              "label": "Shelter & Habitats",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "dwellings"
+            },
+            "Healthcare": {
+              "need": "Healthcare",
+              "label": "Medical Care & Pharma",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "treatments"
+            },
+            "Education": {
+              "need": "Education",
+              "label": "Education & Training",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "school-places"
+            },
+            "Energy": {
+              "need": "Energy",
+              "label": "Power & Fuel Supply",
+              "demand": 27.2,
+              "supply": 25.8,
+              "fulfillment": 95,
+              "shortage": 1.4,
+              "unit": "MWh"
+            },
+            "Transport": {
+              "need": "Transport",
+              "label": "Public & Freight Transit",
+              "demand": 23.3,
+              "supply": 22.1,
+              "fulfillment": 95,
+              "shortage": 1.2,
+              "unit": "passenger-km"
+            },
+            "Connectivity": {
+              "need": "Connectivity",
+              "label": "Data & Telecommunications",
+              "demand": 19.4,
+              "supply": 18.4,
+              "fulfillment": 95,
+              "shortage": 1,
+              "unit": "Gbps"
+            },
+            "Recreation": {
+              "need": "Recreation",
+              "label": "Parks, Culture & Leisure",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "facilities"
+            },
+            "Safety": {
+              "need": "Safety",
+              "label": "Public Security & Civil Shield",
+              "demand": 15.6,
+              "supply": 14.8,
+              "fulfillment": 95,
+              "shortage": 0.8,
+              "unit": "patrols"
+            }
+          },
+          "amenities": {
+            "healthcare": 74,
+            "education": 76,
+            "housing": 78,
+            "water": 80,
+            "sanitation": 77,
+            "electricity": 82,
+            "transport": 73,
+            "safety": 79,
+            "recreation": 71
+          },
+          "sectors": {
+            "agriculture": {
+              "sector": "agriculture",
+              "name": "Agricultural Sector",
+              "baseCapacity": 80,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 80,
+              "allocatedBudget": 15,
+              "employmentShare": 18
+            },
+            "energy": {
+              "sector": "energy",
+              "name": "Energy Grid & Utilities",
+              "baseCapacity": 75,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 75,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "industry": {
+              "sector": "industry",
+              "name": "Industrial Manufacturing",
+              "baseCapacity": 78,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 78,
+              "allocatedBudget": 15,
+              "employmentShare": 22
+            },
+            "healthcare": {
+              "sector": "healthcare",
+              "name": "Healthcare & Life Sciences",
+              "baseCapacity": 72,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 72,
+              "allocatedBudget": 15,
+              "employmentShare": 14
+            },
+            "technology": {
+              "sector": "technology",
+              "name": "High-Tech & Digital Systems",
+              "baseCapacity": 70,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 70,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            },
+            "construction": {
+              "sector": "construction",
+              "name": "Civil Construction & Infra",
+              "baseCapacity": 74,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 74,
+              "allocatedBudget": 15,
+              "employmentShare": 10
+            },
+            "services": {
+              "sector": "services",
+              "name": "Commercial & Financial Services",
+              "baseCapacity": 82,
+              "workforceEfficiency": 1,
+              "effectiveProduction": 82,
+              "allocatedBudget": 15,
+              "employmentShare": 12
+            }
+          },
+          "resources": {
+            "food": {
+              "type": "food",
+              "name": "Grain & Food Rations",
+              "stockpile": 120,
+              "productionRate": 35,
+              "demandRate": 32,
+              "consumptionRate": 32,
+              "shortage": 0,
+              "marketPrice": 1.2,
+              "unit": "M Tons"
+            },
+            "energy": {
+              "type": "energy",
+              "name": "Electric Grid Gigawatts",
+              "stockpile": 95,
+              "productionRate": 28,
+              "demandRate": 26,
+              "consumptionRate": 26,
+              "shortage": 0,
+              "marketPrice": 2,
+              "unit": "GW"
+            },
+            "consumerGoods": {
+              "type": "consumerGoods",
+              "name": "Essential Consumer Goods",
+              "stockpile": 85,
+              "productionRate": 22,
+              "demandRate": 21,
+              "consumptionRate": 21,
+              "shortage": 0,
+              "marketPrice": 3.5,
+              "unit": "k Crates"
+            },
+            "rawMaterials": {
+              "type": "rawMaterials",
+              "name": "Industrial Raw Minerals",
+              "stockpile": 110,
+              "productionRate": 30,
+              "demandRate": 28,
+              "consumptionRate": 28,
+              "shortage": 0,
+              "marketPrice": 2.8,
+              "unit": "M Tons"
+            },
+            "medicine": {
+              "type": "medicine",
+              "name": "Medical Rations & Vaccines",
+              "stockpile": 80,
+              "productionRate": 18,
+              "demandRate": 16,
+              "consumptionRate": 16,
+              "shortage": 0,
+              "marketPrice": 4.5,
+              "unit": "k Doses"
+            },
+            "techComponents": {
+              "type": "techComponents",
+              "name": "Advanced Microchips & Tech",
+              "stockpile": 65,
+              "productionRate": 15,
+              "demandRate": 14,
+              "consumptionRate": 14,
+              "shortage": 0,
+              "marketPrice": 6,
+              "unit": "k Units"
+            }
+          },
+          "projects": []
+        }
+      ],
+      "developmentLevel": 3,
+      "developmentScore": 56,
+      "taxPolicy": {
+        "incomeTax": 20,
+        "corporateTax": 18,
+        "salesTax": 12,
+        "tradeDuty": 5
+      },
+      "budgetDistribution": {
+        "healthcare": 22,
+        "education": 18,
+        "infrastructure": 25,
+        "defence": 15,
+        "research": 10,
+        "stateSubsidies": 10
+      },
+      "resources": {
+        "food": {
+          "type": "food",
+          "name": "Grain & Food Rations",
+          "stockpile": 120,
+          "productionRate": 35,
+          "demandRate": 32,
+          "consumptionRate": 32,
+          "shortage": 0,
+          "marketPrice": 1.2,
+          "unit": "M Tons"
+        },
+        "energy": {
+          "type": "energy",
+          "name": "Electric Grid Gigawatts",
+          "stockpile": 95,
+          "productionRate": 28,
+          "demandRate": 26,
+          "consumptionRate": 26,
+          "shortage": 0,
+          "marketPrice": 2,
+          "unit": "GW"
+        },
+        "consumerGoods": {
+          "type": "consumerGoods",
+          "name": "Essential Consumer Goods",
+          "stockpile": 85,
+          "productionRate": 22,
+          "demandRate": 21,
+          "consumptionRate": 21,
+          "shortage": 0,
+          "marketPrice": 3.5,
+          "unit": "k Crates"
+        },
+        "rawMaterials": {
+          "type": "rawMaterials",
+          "name": "Industrial Raw Minerals",
+          "stockpile": 110,
+          "productionRate": 30,
+          "demandRate": 28,
+          "consumptionRate": 28,
+          "shortage": 0,
+          "marketPrice": 2.8,
+          "unit": "M Tons"
+        },
+        "medicine": {
+          "type": "medicine",
+          "name": "Medical Rations & Vaccines",
+          "stockpile": 80,
+          "productionRate": 18,
+          "demandRate": 16,
+          "consumptionRate": 16,
+          "shortage": 0,
+          "marketPrice": 4.5,
+          "unit": "k Doses"
+        },
+        "techComponents": {
+          "type": "techComponents",
+          "name": "Advanced Microchips & Tech",
+          "stockpile": 65,
+          "productionRate": 15,
+          "demandRate": 14,
+          "consumptionRate": 14,
+          "shortage": 0,
+          "marketPrice": 6,
+          "unit": "k Units"
+        }
+      },
+      "actionPoints": 5,
+      "maxActionPoints": 5,
+      "players": {
+        "PRIME_MINISTER": {
+          "id": "pl_mtpidi55_xfsrj",
+          "name": "President Vance",
+          "role": "PRIME_MINISTER",
+          "teamId": "team_ely_mtpidi55",
+          "isOnline": true,
+          "joinedAt": 1788680815385
+        },
+        "FINANCE_MINISTER": null,
+        "HEALTH_ENVIRONMENT_MINISTER": null,
+        "INFRASTRUCTURE_TRANSPORT_MINISTER": null
+      },
+      "unassignedMembers": [],
+      "isReady": false,
+      "activeCrisis": null,
+      "resolvedCrises": [],
+      "appliedActionIds": [],
+      "activePolicies": [],
+      "taxRate": 20,
+      "globalFundContribution": 0,
+      "aidGiven": 0,
+      "aidReceived": 0,
+      "successfulTradesCount": 0,
+      "crisisMitigatedCount": 0,
+      "createdAt": 1788680815386
+    }
+  ],
+  "operations": [],
+  "crises": [],
+  "events": [
+    {
+      "id": "ev_init_1788679170874",
+      "timestamp": 1788679170874,
+      "eventType": "GAME_INITIALIZED",
+      "message": "ChainQuest Event Control Engine online. Dynamic Sovereign Registration active (max 10 nations).",
+      "severity": "INFO"
+    },
+    {
+      "eventType": "MATCH_RESET",
+      "message": "Match database reset by Chief Adjudicator. Return to empty state.",
+      "severity": "WARNING",
+      "id": "ev_1788680058564_1mof",
+      "timestamp": 1788680058564
+    },
+    {
+      "eventType": "MATCH_RESET",
+      "message": "Match database reset by Chief Adjudicator. Return to empty state.",
+      "severity": "WARNING",
+      "id": "ev_1788680091636_xjym",
+      "timestamp": 1788680091636
+    },
+    {
+      "eventType": "NATION_FOUNDED",
+      "message": "SOVEREIGN NATION ESTABLISHED: Republic of Valoria (VAL) founded by Prime Minister Elena Rostova. (1/10 nations registered).",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtphxzp6",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680091643_4q4k",
+      "timestamp": 1788680091643
+    },
+    {
+      "eventType": "CABINET_MEMBER_JOINED",
+      "message": "Marcus Vance joined Republic of Valoria delegation via invite code. Awaiting Prime Minister portfolio assignment.",
+      "severity": "INFO",
+      "countryId": "team_val_mtphxzp6",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680091653_lqlh",
+      "timestamp": 1788680091653
+    },
+    {
+      "eventType": "MATCH_RESET",
+      "message": "Match database reset by Chief Adjudicator. Return to empty state.",
+      "severity": "WARNING",
+      "id": "ev_1788680141068_f4mf",
+      "timestamp": 1788680141068
+    },
+    {
+      "eventType": "NATION_FOUNDED",
+      "message": "SOVEREIGN NATION ESTABLISHED: Republic of Valoria (VAL) founded by Prime Minister Elena Rostova. (1/10 nations registered).",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtphz1ua",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680141075_trpu",
+      "timestamp": 1788680141075
+    },
+    {
+      "eventType": "CABINET_MEMBER_JOINED",
+      "message": "Marcus Vance joined Republic of Valoria delegation via invite code. Awaiting Prime Minister portfolio assignment.",
+      "severity": "INFO",
+      "countryId": "team_val_mtphz1ua",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680141082_ic55",
+      "timestamp": 1788680141082
+    },
+    {
+      "eventType": "MATCH_RESET",
+      "message": "Match database reset by Chief Adjudicator. Return to empty state.",
+      "severity": "WARNING",
+      "id": "ev_1788680175568_43mh",
+      "timestamp": 1788680175568
+    },
+    {
+      "eventType": "NATION_FOUNDED",
+      "message": "SOVEREIGN NATION ESTABLISHED: Republic of Valoria (VAL) founded by Prime Minister Elena Rostova. (1/10 nations registered).",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtphzsgl",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680175573_py1r",
+      "timestamp": 1788680175573
+    },
+    {
+      "eventType": "CABINET_MEMBER_JOINED",
+      "message": "Marcus Vance joined Republic of Valoria delegation via invite code. Awaiting Prime Minister portfolio assignment.",
+      "severity": "INFO",
+      "countryId": "team_val_mtphzsgl",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680175581_s9l1",
+      "timestamp": 1788680175581
+    },
+    {
+      "eventType": "MINISTER_APPOINTED",
+      "message": "PORTFOLIO RATIFICATION: Prime Minister Elena Rostova appointed Marcus Vance as Finance Minister of Republic of Valoria.",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtphzsgl",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680175589_696k",
+      "timestamp": 1788680175589
+    },
+    {
+      "eventType": "CABINET_MEMBER_JOINED",
+      "message": "Kenji Sato joined Republic of Valoria delegation via invite code. Awaiting Prime Minister portfolio assignment.",
+      "severity": "INFO",
+      "countryId": "team_val_mtphzsgl",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680175596_q4sh",
+      "timestamp": 1788680175596
+    },
+    {
+      "eventType": "MINISTER_APPOINTED",
+      "message": "PORTFOLIO RATIFICATION: Prime Minister Elena Rostova appointed Kenji Sato as Infrastructure & Transport Minister of Republic of Valoria.",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtphzsgl",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680175602_rdue",
+      "timestamp": 1788680175602
+    },
+    {
+      "eventType": "CABINET_MEMBER_JOINED",
+      "message": "Dr. Maya Lin joined Republic of Valoria delegation via invite code. Awaiting Prime Minister portfolio assignment.",
+      "severity": "INFO",
+      "countryId": "team_val_mtphzsgl",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680175616_68gu",
+      "timestamp": 1788680175616
+    },
+    {
+      "eventType": "MINISTER_APPOINTED",
+      "message": "PORTFOLIO RATIFICATION: Prime Minister Elena Rostova appointed Dr. Maya Lin as Health & Environment Minister of Republic of Valoria.",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtphzsgl",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680175629_sx4n",
+      "timestamp": 1788680175629
+    },
+    {
+      "eventType": "NATION_FOUNDED",
+      "message": "SOVEREIGN NATION ESTABLISHED: Solaris Federation (SOL) founded by Prime Minister Arthur Pendelton. (2/10 nations registered).",
+      "severity": "SUCCESS",
+      "countryId": "team_sol_mtphzsiq",
+      "countryName": "Solaris Federation",
+      "id": "ev_1788680175650_1sm8",
+      "timestamp": 1788680175650
+    },
+    {
+      "eventType": "GAME_INITIALIZED",
+      "message": "Tournament \"ChainQuest Global Summit 2026\" initialized. Standing by for dynamic sovereign cabinet registration (up to 10 nations).",
+      "severity": "SUCCESS",
+      "id": "ev_1788680175658_dte8",
+      "timestamp": 1788680175658
+    },
+    {
+      "eventType": "GAME_STARTED",
+      "message": "Tournament started by Chief Adjudicator. Authoritative simulation engaged for 2 sovereign nations across 1,000,000,000 world citizens. Nation rosters and ministerial portfolios are locked.",
+      "severity": "SUCCESS",
+      "id": "ev_1788680175661_c1fg",
+      "timestamp": 1788680175661
+    },
+    {
+      "eventType": "MATCH_RESET",
+      "message": "Match database reset by Chief Adjudicator. Return to empty state.",
+      "severity": "WARNING",
+      "id": "ev_1788680218808_5j74",
+      "timestamp": 1788680218808
+    },
+    {
+      "eventType": "NATION_FOUNDED",
+      "message": "SOVEREIGN NATION ESTABLISHED: Republic of Valoria (VAL) founded by Prime Minister Elena Rostova. (1/10 nations registered).",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680218819_zdn6",
+      "timestamp": 1788680218819
+    },
+    {
+      "eventType": "CABINET_MEMBER_JOINED",
+      "message": "Marcus Vance joined Republic of Valoria delegation via invite code. Awaiting Prime Minister portfolio assignment.",
+      "severity": "INFO",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680218825_f3ly",
+      "timestamp": 1788680218825
+    },
+    {
+      "eventType": "MINISTER_APPOINTED",
+      "message": "PORTFOLIO RATIFICATION: Prime Minister Elena Rostova appointed Marcus Vance as Finance Minister of Republic of Valoria.",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680218831_9p3u",
+      "timestamp": 1788680218831
+    },
+    {
+      "eventType": "CABINET_MEMBER_JOINED",
+      "message": "Kenji Sato joined Republic of Valoria delegation via invite code. Awaiting Prime Minister portfolio assignment.",
+      "severity": "INFO",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680218844_ig29",
+      "timestamp": 1788680218844
+    },
+    {
+      "eventType": "MINISTER_APPOINTED",
+      "message": "PORTFOLIO RATIFICATION: Prime Minister Elena Rostova appointed Kenji Sato as Infrastructure & Transport Minister of Republic of Valoria.",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680218851_w5ct",
+      "timestamp": 1788680218851
+    },
+    {
+      "eventType": "CABINET_MEMBER_JOINED",
+      "message": "Dr. Maya Lin joined Republic of Valoria delegation via invite code. Awaiting Prime Minister portfolio assignment.",
+      "severity": "INFO",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680218858_idzr",
+      "timestamp": 1788680218858
+    },
+    {
+      "eventType": "MINISTER_APPOINTED",
+      "message": "PORTFOLIO RATIFICATION: Prime Minister Elena Rostova appointed Dr. Maya Lin as Health & Environment Minister of Republic of Valoria.",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680218864_0pi0",
+      "timestamp": 1788680218864
+    },
+    {
+      "eventType": "NATION_FOUNDED",
+      "message": "SOVEREIGN NATION ESTABLISHED: Solaris Federation (SOL) founded by Prime Minister Arthur Pendelton. (2/10 nations registered).",
+      "severity": "SUCCESS",
+      "countryId": "team_sol_mtpi0pvo",
+      "countryName": "Solaris Federation",
+      "id": "ev_1788680218885_f15c",
+      "timestamp": 1788680218885
+    },
+    {
+      "eventType": "GAME_INITIALIZED",
+      "message": "Tournament \"ChainQuest Global Summit 2026\" initialized. Standing by for dynamic sovereign cabinet registration (up to 10 nations).",
+      "severity": "SUCCESS",
+      "id": "ev_1788680218892_vzq2",
+      "timestamp": 1788680218892
+    },
+    {
+      "eventType": "GAME_STARTED",
+      "message": "Tournament started by Chief Adjudicator. Authoritative simulation engaged for 2 sovereign nations across 1,000,000,000 world citizens. Nation rosters and ministerial portfolios are locked.",
+      "severity": "SUCCESS",
+      "id": "ev_1788680218895_hkrl",
+      "timestamp": 1788680218895
+    },
+    {
+      "eventType": "TIME_WARP",
+      "message": "FAST FORWARD: Admin Chief Adjudicator advanced match simulation by +30s.",
+      "severity": "WARNING",
+      "id": "ev_1788680218924_3jc4",
+      "timestamp": 1788680218924
+    },
+    {
+      "eventType": "OPERATION_STARTED",
+      "message": "PROVINCIAL DIRECTIVE: Marcus Vance (Finance Minister) commenced \"Provincial Commercial Zone Overhaul\" in Republic of Valoria Northern Province (Finance & Agrilands). ($4B allocated).",
+      "severity": "INFO",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680218934_0r0k",
+      "timestamp": 1788680218934
+    },
+    {
+      "eventType": "POLICY_ENACTED",
+      "message": "NATIONAL BUDGET REFORM: Prime Minister Elena Rostova ratified fiscal allocations for Republic of Valoria.",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680218946_5p0j",
+      "timestamp": 1788680218946
+    },
+    {
+      "eventType": "PHASE_CHANGED",
+      "message": "Tournament advanced to GENERAL_CRISIS by Chief Adjudicator. Phase timer set to 50 minutes.",
+      "severity": "INFO",
+      "id": "ev_1788680218954_m0at",
+      "timestamp": 1788680218954
+    },
+    {
+      "eventType": "OPERATION_COMPLETED",
+      "message": "STATE PROJECT COMPLETED: Provincial Commercial Zone Overhaul successfully deployed in Republic of Valoria Northern Province (Finance & Agrilands).",
+      "severity": "SUCCESS",
+      "countryId": "team_val_mtpi0ptv",
+      "countryName": "Republic of Valoria",
+      "id": "ev_1788680233059_tnha",
+      "timestamp": 1788680233059
+    },
+    {
+      "eventType": "NATION_FOUNDED",
+      "message": "SOVEREIGN NATION ESTABLISHED: Elysium Republic (ELY) founded by Prime Minister President Vance. (3 sovereign nations registered).",
+      "severity": "SUCCESS",
+      "countryId": "team_ely_mtpidi55",
+      "countryName": "Elysium Republic",
+      "id": "ev_1788680815387_ut9u",
+      "timestamp": 1788680815387
+    }
+  ],
+  "auditLogs": [
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679174851_6zre",
+      "timestamp": 1788679174851
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679180855_wtib",
+      "timestamp": 1788679180855
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679183873_p7kb",
+      "timestamp": 1788679183873
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679186842_kr35",
+      "timestamp": 1788679186842
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679189851_mivd",
+      "timestamp": 1788679189852
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679191234_ot8f",
+      "timestamp": 1788679191235
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679191300_hlf6",
+      "timestamp": 1788679191300
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679191366_o2kv",
+      "timestamp": 1788679191366
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679191434_cut1",
+      "timestamp": 1788679191434
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679194721_1d33",
+      "timestamp": 1788679194721
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679197230_f8ng",
+      "timestamp": 1788679197230
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679200227_zbb4",
+      "timestamp": 1788679200227
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679203235_jpa8",
+      "timestamp": 1788679203235
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679206658_32rh",
+      "timestamp": 1788679206658
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679209668_ppqg",
+      "timestamp": 1788679209668
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679212656_lp7i",
+      "timestamp": 1788679212656
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679215654_ocrc",
+      "timestamp": 1788679215654
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679218663_uvup",
+      "timestamp": 1788679218663
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679221672_umbw",
+      "timestamp": 1788679221672
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679224792_ko9h",
+      "timestamp": 1788679224792
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679227651_alqs",
+      "timestamp": 1788679227651
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679230641_9qmg",
+      "timestamp": 1788679230641
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679233651_xjd8",
+      "timestamp": 1788679233651
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679236675_yjbs",
+      "timestamp": 1788679236675
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679239668_2hh7",
+      "timestamp": 1788679239668
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679242839_r9pu",
+      "timestamp": 1788679242839
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679245659_oipe",
+      "timestamp": 1788679245659
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679248666_csee",
+      "timestamp": 1788679248667
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679251655_ok4b",
+      "timestamp": 1788679251655
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679254656_9525",
+      "timestamp": 1788679254656
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679257653_l6me",
+      "timestamp": 1788679257653
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679260650_up09",
+      "timestamp": 1788679260650
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679263635_4z03",
+      "timestamp": 1788679263635
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679271106_hum4",
+      "timestamp": 1788679271106
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679272228_3k9s",
+      "timestamp": 1788679272228
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679275253_pwe1",
+      "timestamp": 1788679275253
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679278239_0xrf",
+      "timestamp": 1788679278239
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679281232_sy1j",
+      "timestamp": 1788679281232
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679284239_5ydz",
+      "timestamp": 1788679284239
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679287668_bmm5",
+      "timestamp": 1788679287668
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679290654_75ek",
+      "timestamp": 1788679290654
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679293255_v6ek",
+      "timestamp": 1788679293255
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679296280_tlap",
+      "timestamp": 1788679296280
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679299232_p7d7",
+      "timestamp": 1788679299232
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679302258_jlvj",
+      "timestamp": 1788679302258
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679305238_p77h",
+      "timestamp": 1788679305238
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679308232_0klz",
+      "timestamp": 1788679308232
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679310927_pwg1",
+      "timestamp": 1788679310927
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679310991_gucs",
+      "timestamp": 1788679310991
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679311067_k4ut",
+      "timestamp": 1788679311067
+    },
+    {
+      "adminId": "UNAUTHORIZED_ATTEMPT",
+      "adminName": "Unknown Client",
+      "action": "ADMIN_ACCESS_DENIED",
+      "target": "/api/admin/match",
+      "result": "DENIED",
+      "details": "Attempted access without valid token from IP: 127.0.0.1",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788679311155_u95e",
+      "timestamp": 1788679311155
+    },
+    {
+      "adminId": "UNKNOWN",
+      "adminName": "Unverified User",
+      "action": "ADMIN_LOGIN_FAILED",
+      "target": "COMMAND_CENTER",
+      "result": "FAILED",
+      "details": "Invalid Admin Security Key supplied",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680045290_al2p",
+      "timestamp": 1788680045290
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "ADMIN_LOGIN",
+      "target": "COMMAND_CENTER",
+      "result": "SUCCESS",
+      "details": "Admin Command Center session authenticated",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680058552_a6tq",
+      "timestamp": 1788680058552
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "RESET_MATCH",
+      "target": "none",
+      "result": "SUCCESS",
+      "details": "Purged match state and returned to empty uninitialized state",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680058564_tyor",
+      "timestamp": 1788680058564
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "ADMIN_LOGIN",
+      "target": "COMMAND_CENTER",
+      "result": "SUCCESS",
+      "details": "Admin Command Center session authenticated",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680091623_wmsw",
+      "timestamp": 1788680091623
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "RESET_MATCH",
+      "target": "none",
+      "result": "SUCCESS",
+      "details": "Purged match state and returned to empty uninitialized state",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680091636_1rsu",
+      "timestamp": 1788680091636
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "ADMIN_LOGIN",
+      "target": "COMMAND_CENTER",
+      "result": "SUCCESS",
+      "details": "Admin Command Center session authenticated",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680141058_nbix",
+      "timestamp": 1788680141058
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "RESET_MATCH",
+      "target": "none",
+      "result": "SUCCESS",
+      "details": "Purged match state and returned to empty uninitialized state",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680141068_k1oh",
+      "timestamp": 1788680141068
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "ADMIN_LOGIN",
+      "target": "COMMAND_CENTER",
+      "result": "SUCCESS",
+      "details": "Admin Command Center session authenticated",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680175560_fchd",
+      "timestamp": 1788680175560
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "RESET_MATCH",
+      "target": "none",
+      "result": "SUCCESS",
+      "details": "Purged match state and returned to empty uninitialized state",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680175568_g2b6",
+      "timestamp": 1788680175568
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "INITIALIZE_MATCH",
+      "target": "match_cq_mtphzsiy",
+      "result": "SUCCESS",
+      "details": "Initialized new tournament match \"ChainQuest Global Summit 2026\" with dynamic nation roster",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680175658_2mfl",
+      "timestamp": 1788680175658
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "START_GAME",
+      "target": "match_cq_mtphzsiy",
+      "result": "SUCCESS",
+      "details": "Started authoritative tournament clock and simulation engine",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680175661_5gs3",
+      "timestamp": 1788680175661
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "ADMIN_LOGIN",
+      "target": "COMMAND_CENTER",
+      "result": "SUCCESS",
+      "details": "Admin Command Center session authenticated",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680218799_ipul",
+      "timestamp": 1788680218799
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "RESET_MATCH",
+      "target": "match_cq_mtphzsiy",
+      "result": "SUCCESS",
+      "details": "Purged match state and returned to empty uninitialized state",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680218808_2ezb",
+      "timestamp": 1788680218808
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "INITIALIZE_MATCH",
+      "target": "match_cq_mtpi0pvw",
+      "result": "SUCCESS",
+      "details": "Initialized new tournament match \"ChainQuest Global Summit 2026\" with dynamic nation roster",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680218892_9y21",
+      "timestamp": 1788680218892
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "START_GAME",
+      "target": "match_cq_mtpi0pvw",
+      "result": "SUCCESS",
+      "details": "Started authoritative tournament clock and simulation engine",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680218895_xyty",
+      "timestamp": 1788680218895
+    },
+    {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "action": "CHANGE_PHASE",
+      "target": "GENERAL_CRISIS",
+      "result": "SUCCESS",
+      "details": "Advanced match phase to GENERAL_CRISIS",
+      "ipAddress": "127.0.0.1",
+      "id": "audit_1788680218954_xu4s",
+      "timestamp": 1788680218954
+    }
+  ],
+  "notifications": [
+    {
+      "type": "CRISIS_ALERT",
+      "title": "Phase 1: National Crises Escalation",
+      "message": "Severe domestic emergencies reported across all sovereign capitals. Ministerial response required.",
+      "severity": "CRITICAL",
+      "id": "notif_1788680218954_b3p8",
+      "timestamp": 1788680218954,
+      "read": false
+    }
+  ],
+  "adminTokens": {
+    "adm_mtphxa5z_zwi8pmw0": {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "expiresAt": 1788766458551
+    },
+    "adm_mtphxzom_g4avckvn": {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "expiresAt": 1788766491622
+    },
+    "adm_mtphz1tt_yfpceggh": {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "expiresAt": 1788766541057
+    },
+    "adm_mtphzsg7_rlp18m3t": {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "expiresAt": 1788766575559
+    },
+    "adm_mtpi0pt9_9z41gvw1": {
+      "adminId": "admin_root",
+      "adminName": "Chief Adjudicator",
+      "expiresAt": 1788766618797
+    }
+  },
+  "playerAccounts": {
+    "tok_mtphxzp6_nx7xxsya": {
+      "id": "pl_mtphxzp6_5x9yq",
+      "name": "Elena Rostova",
+      "emailOrUsername": "elena@valoria.gov",
+      "teamId": "team_val_mtphxzp6",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "PRIME_MINISTER",
+      "roleLabel": "Prime Minister",
+      "isReady": false,
+      "isFounder": true,
+      "token": "tok_mtphxzp6_nx7xxsya",
+      "registeredAt": 1788680091643,
+      "lastLoginAt": 1788680091643
+    },
+    "tok_mtphxzph_8tq2xvtm": {
+      "id": "pl_mtphxzph_dy1m5",
+      "name": "Marcus Vance",
+      "emailOrUsername": "marcus@valoria.gov",
+      "teamId": "team_val_mtphxzp6",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "UNASSIGNED",
+      "roleLabel": "Cabinet Member (Unassigned)",
+      "isReady": false,
+      "isFounder": false,
+      "token": "tok_mtphxzph_8tq2xvtm",
+      "registeredAt": 1788680091653,
+      "lastLoginAt": 1788680091653
+    },
+    "tok_mtphz1ua_oyqs55aa": {
+      "id": "pl_mtphz1ua_b1spw",
+      "name": "Elena Rostova",
+      "emailOrUsername": "elena@valoria.gov",
+      "teamId": "team_val_mtphz1ua",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "PRIME_MINISTER",
+      "roleLabel": "Prime Minister",
+      "isReady": false,
+      "isFounder": true,
+      "token": "tok_mtphz1ua_oyqs55aa",
+      "registeredAt": 1788680141075,
+      "lastLoginAt": 1788680141075
+    },
+    "tok_mtphz1ui_obwnxvmi": {
+      "id": "pl_mtphz1ui_un2lo",
+      "name": "Marcus Vance",
+      "emailOrUsername": "marcus@valoria.gov",
+      "teamId": "team_val_mtphz1ua",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "UNASSIGNED",
+      "roleLabel": "Cabinet Member (Unassigned)",
+      "isReady": false,
+      "isFounder": false,
+      "token": "tok_mtphz1ui_obwnxvmi",
+      "registeredAt": 1788680141082,
+      "lastLoginAt": 1788680141082
+    },
+    "tok_mtphzsgl_09gksoe0": {
+      "id": "pl_mtphzsgl_6vli8",
+      "name": "Elena Rostova",
+      "emailOrUsername": "elena@valoria.gov",
+      "teamId": "team_val_mtphzsgl",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "PRIME_MINISTER",
+      "roleLabel": "Prime Minister",
+      "isReady": true,
+      "isFounder": true,
+      "token": "tok_mtphzsgl_09gksoe0",
+      "registeredAt": 1788680175573,
+      "lastLoginAt": 1788680175573
+    },
+    "tok_mtphzsgt_k7xwx7w7": {
+      "id": "pl_mtphzsgt_836pb",
+      "name": "Marcus Vance",
+      "emailOrUsername": "marcus@valoria.gov",
+      "teamId": "team_val_mtphzsgl",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "FINANCE_MINISTER",
+      "roleLabel": "Finance Minister",
+      "isReady": true,
+      "isFounder": false,
+      "token": "tok_mtphzsgt_k7xwx7w7",
+      "registeredAt": 1788680175581,
+      "lastLoginAt": 1788680175581
+    },
+    "tok_mtphzsh8_m41vzu9h": {
+      "id": "pl_mtphzsh8_4h1jg",
+      "name": "Kenji Sato",
+      "emailOrUsername": "kenji@valoria.gov",
+      "teamId": "team_val_mtphzsgl",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "INFRASTRUCTURE_TRANSPORT_MINISTER",
+      "roleLabel": "Infrastructure & Transport Minister",
+      "isReady": true,
+      "isFounder": false,
+      "token": "tok_mtphzsh8_m41vzu9h",
+      "registeredAt": 1788680175596,
+      "lastLoginAt": 1788680175596
+    },
+    "tok_mtphzshs_p63cqb7q": {
+      "id": "pl_mtphzshs_l3bjy",
+      "name": "Dr. Maya Lin",
+      "emailOrUsername": "maya@valoria.gov",
+      "teamId": "team_val_mtphzsgl",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "HEALTH_ENVIRONMENT_MINISTER",
+      "roleLabel": "Health & Environment Minister",
+      "isReady": true,
+      "isFounder": false,
+      "token": "tok_mtphzshs_p63cqb7q",
+      "registeredAt": 1788680175616,
+      "lastLoginAt": 1788680175616
+    },
+    "tok_mtphzsiq_v8iqv2mb": {
+      "id": "pl_mtphzsiq_620e6",
+      "name": "Arthur Pendelton",
+      "emailOrUsername": "arthur@solaris.gov",
+      "teamId": "team_sol_mtphzsiq",
+      "teamName": "Solaris Federation",
+      "teamCode": "SOL",
+      "role": "PRIME_MINISTER",
+      "roleLabel": "Prime Minister",
+      "isReady": false,
+      "isFounder": true,
+      "token": "tok_mtphzsiq_v8iqv2mb",
+      "registeredAt": 1788680175650,
+      "lastLoginAt": 1788680175650
+    },
+    "tok_mtpi0ptv_uzke93aq": {
+      "id": "pl_mtpi0ptv_ygj0j",
+      "name": "Elena Rostova",
+      "emailOrUsername": "elena@valoria.gov",
+      "teamId": "team_val_mtpi0ptv",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "PRIME_MINISTER",
+      "roleLabel": "Prime Minister",
+      "isReady": true,
+      "isFounder": true,
+      "token": "tok_mtpi0ptv_uzke93aq",
+      "registeredAt": 1788680218819,
+      "lastLoginAt": 1788680218819
+    },
+    "tok_mtpi0pu1_2d85s3u7": {
+      "id": "pl_mtpi0pu1_mo8v5",
+      "name": "Marcus Vance",
+      "emailOrUsername": "marcus@valoria.gov",
+      "teamId": "team_val_mtpi0ptv",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "FINANCE_MINISTER",
+      "roleLabel": "Finance Minister",
+      "isReady": true,
+      "isFounder": false,
+      "token": "tok_mtpi0pu1_2d85s3u7",
+      "registeredAt": 1788680218825,
+      "lastLoginAt": 1788680218825
+    },
+    "tok_mtpi0puk_tv9946lh": {
+      "id": "pl_mtpi0puk_5av8h",
+      "name": "Kenji Sato",
+      "emailOrUsername": "kenji@valoria.gov",
+      "teamId": "team_val_mtpi0ptv",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "INFRASTRUCTURE_TRANSPORT_MINISTER",
+      "roleLabel": "Infrastructure & Transport Minister",
+      "isReady": true,
+      "isFounder": false,
+      "token": "tok_mtpi0puk_tv9946lh",
+      "registeredAt": 1788680218844,
+      "lastLoginAt": 1788680218844
+    },
+    "tok_mtpi0puy_5eemf2vm": {
+      "id": "pl_mtpi0pux_btb6a",
+      "name": "Dr. Maya Lin",
+      "emailOrUsername": "maya@valoria.gov",
+      "teamId": "team_val_mtpi0ptv",
+      "teamName": "Republic of Valoria",
+      "teamCode": "VAL",
+      "role": "HEALTH_ENVIRONMENT_MINISTER",
+      "roleLabel": "Health & Environment Minister",
+      "isReady": true,
+      "isFounder": false,
+      "token": "tok_mtpi0puy_5eemf2vm",
+      "registeredAt": 1788680218858,
+      "lastLoginAt": 1788680218858
+    },
+    "tok_mtpi0pvo_cxhsi1fr": {
+      "id": "pl_mtpi0pvo_gcpmq",
+      "name": "Arthur Pendelton",
+      "emailOrUsername": "arthur@solaris.gov",
+      "teamId": "team_sol_mtpi0pvo",
+      "teamName": "Solaris Federation",
+      "teamCode": "SOL",
+      "role": "PRIME_MINISTER",
+      "roleLabel": "Prime Minister",
+      "isReady": false,
+      "isFounder": true,
+      "token": "tok_mtpi0pvo_cxhsi1fr",
+      "registeredAt": 1788680218884,
+      "lastLoginAt": 1788680218884
+    },
+    "tok_mtpidi55_h4bv4kdf": {
+      "id": "pl_mtpidi55_xfsrj",
+      "name": "President Vance",
+      "emailOrUsername": "president vance",
+      "teamId": "team_ely_mtpidi55",
+      "teamName": "Elysium Republic",
+      "teamCode": "ELY",
+      "role": "PRIME_MINISTER",
+      "roleLabel": "Prime Minister",
+      "isReady": false,
+      "isFounder": true,
+      "token": "tok_mtpidi55_h4bv4kdf",
+      "registeredAt": 1788680815386,
+      "lastLoginAt": 1788680815386
+    }
+  }
+}

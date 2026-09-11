@@ -1,0 +1,6 @@
+{
+  "name": "Global Governance Crisis",
+  "description": "A 3-hour multiplayer crisis simulation for 8-10 teams with role-based governance, real-time WebSocket sync, deterministic crisis resolution, and Game Master controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
